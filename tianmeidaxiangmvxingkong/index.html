@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美大象mv星空_星空视觉MV创作_天美大象影像作品</title>
+<meta name="description" content="天美大象mv星空专题，聚焦星空主题视觉MV创作，呈现天美大象影像作品、幕后花絮与观演指南，探索星空美学与影像表达。">
+<meta name="keywords" content="天美大象mv星空,星空视觉MV,天美大象影像作品">
+<meta name="author" content="天美大象影像工作室">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --brand:#2a3f8f;
+    --brand-2:#5b6fd6;
+    --accent:#f2b544;
+    --ink:#1c2340;
+    --ink-soft:#4a5372;
+    --line:#e3e7f3;
+    --bg:#f7f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(30,40,90,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+  .wrap{width:92%;max-width:1120px;margin:0 auto}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4vw,2.4rem)}
+  h2{font-size:clamp(1.3rem,3vw,1.75rem)}
+  h3{font-size:1.08rem}
+  p{margin:0 0 1em}
+  section{padding:56px 0}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,248,253,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--ink)}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;
+  }
+  nav.main ul{list-style:none;display:flex;gap:20px;margin:0;padding:0}
+  nav.main a{font-size:.95rem;color:var(--ink-soft);font-weight:500}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand);text-decoration:none}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--ink);cursor:pointer}
+  .menu-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 320px at 15% -10%,rgba(91,111,214,.35),transparent 70%),
+      radial-gradient(700px 300px at 95% 0%,rgba(242,181,68,.22),transparent 70%),
+      linear-gradient(160deg,#1a2350,#2a3f8f 55%,#3b4ba6);
+    color:#eef1ff;
+    padding:72px 0 64px;
+  }
+  .hero h1{color:#fff}
+  .hero .lead{font-size:clamp(1rem,2vw,1.12rem);color:#d9dfff;max-width:46em}
+  .hero .tagline{display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;font-weight:700}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn{
+    display:inline-block;border:0;border-radius:999px;padding:12px 24px;
+    font-size:.95rem;font-weight:700;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn.primary{background:var(--accent);color:#2a2200}
+  .btn.primary:hover,.btn.primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,181,68,.35);text-decoration:none;color:#2a2200}
+  .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:rgba(255,255,255,.24);text-decoration:none;color:#fff}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px}
+  .hero-stats div{min-width:110px}
+  .hero-stats strong{display:block;font-size:1.6rem;color:#fff}
+  .hero-stats span{font-size:.86rem;color:#c6cdf0}
+
+  /* cards & grid */
+  .grid{display:grid;gap:24px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(30,40,90,.14)}
+  .card .body{padding:20px 22px 24px}
+  .card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .card .kicker{font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:.08em;text-transform:uppercase}
+  .card h3{margin-top:8px}
+  .card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+  .section-head{max-width:52em;margin-bottom:32px}
+  .section-head p{color:var(--ink-soft);margin-bottom:0}
+
+  /* filters */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:8px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;font-weight:600;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* list */
+  .list{list-style:none;margin:0;padding:0}
+  .list li{
+    padding:18px 0;border-bottom:1px dashed var(--line);
+    display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;
+  }
+  .list li:last-child{border-bottom:0}
+  .list .date{flex:0 0 96px;font-size:.86rem;color:var(--ink-soft);font-weight:700}
+  .list .txt{flex:1 1 260px;min-width:0}
+  .list .txt h3{margin:0 0 4px;font-size:1rem}
+  .list .txt p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* detail / split */
+  .split{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* actions bar */
+  .actionbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:9px 18px;font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+    display:inline-flex;align-items:center;gap:8px;transition:all .18s ease;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .act.on.fav{background:var(--accent);border-color:var(--accent);color:#2a2200}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:16px 20px;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:12px;align-items:center;
+  }
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+  .faq-q .ind{transition:transform .2s ease;color:var(--brand-2);font-weight:800}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 20px 18px;color:var(--ink-soft);font-size:.95rem}
+  .faq-item.open .faq-a{display:block}
+
+  /* footer */
+  footer.site{background:#16204a;color:#c9d1f0;padding:48px 0 28px}
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:12px}
+  footer.site a{color:#c9d1f0;font-size:.92rem}
+  footer.site a:hover,footer.site a:focus-visible{color:#fff}
+  footer.site ul{list-style:none;margin:0;padding:0;line-height:2}
+  .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.84rem;color:#9fa9d4;text-align:center}
+
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#1c2340;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(42,63,143,.4);opacity:0;pointer-events:none;transition:opacity .25s ease;
+    z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(18,24,55,.6);display:none;
+    align-items:center;justify-content:center;padding:20px;z-index:120;
+  }
+  .modal.show{display:flex}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;padding:28px;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal-box h3{margin-top:0}
+  .modal-box p{color:var(--ink-soft);font-size:.94rem}
+  .modal-close{
+    margin-top:8px;background:var(--brand);color:#fff;border:0;border-radius:999px;
+    padding:10px 22px;font-weight:700;cursor:pointer;font-size:.92rem;
+  }
+  .modal-close:hover{background:var(--brand-2)}
+  .modal-close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:24px}
+    footer.site .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    section{padding:42px 0}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 24px rgba(30,40,90,.08);padding:10px 0;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:0 6%}
+    nav.main li{border-bottom:1px solid var(--line)}
+    nav.main li:last-child{border-bottom:0}
+    nav.main a{display:block;padding:13px 4px}
+    .menu-btn{display:inline-block}
+    .g3,.g2{grid-template-columns:1fr}
+    .hero{padding:52px 0 46px}
+    .hero-stats{gap:18px}
+    .list .date{flex-basis:100%}
+    footer.site .fgrid{grid-template-columns:1fr}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo" aria-label="天美大象mv星空 站标">
+      <span class="mark" aria-hidden="true">星</span>
+      <span>天美大象mv星空</span>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">影像定位</a></li>
+        <li><a href="#works">星空作品</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#guide">观演指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap">
+      <span class="tagline">Starry Visual · MV Archive</span>
+      <h1>天美大象mv星空：把星河写进影像的作品专题</h1>
+      <p class="lead">天美大象mv星空是一组以星空为母题的视觉 MV 创作集合。作品以夜色、星轨与城市微光为核心意象，用克制的镜头语言讲述人与夜空之间的距离感。这里整理了作品脉络、创作方法与观演信息，帮助你理解星空视觉 MV 的完整表达。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#works">浏览星空作品</a>
+        <a class="btn ghost" href="#guide">查看观演指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12</strong><span>星空主题影像篇目</span></div>
+        <div><strong>4K</strong><span>主流画质呈现</span></div>
+        <div><strong>6</strong><span>城市夜空取景地</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于天美大象mv星空的美学定位</h2>
+        <p>星空并不只是背景，它是叙事的第二个主角。天美大象mv星空把光污染、银河方位与拍摄窗口纳入同一套创作逻辑，使画面里的星星真实可信。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=60" alt="深蓝夜空中银河带与散落星尘的星空画面" loading="lazy">
+          <div class="body">
+            <span class="kicker">光色结构</span>
+            <h3>冷蓝主调与暖色点睛</h3>
+            <p>以深蓝压住画面底部，用琥珀色微光点出人物位置，让星空视觉 MV 的冷暖对比服务于情绪起伏，而非单纯的炫色。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=60" alt="星空下延展的山脊剪影与缓慢移动的星轨" loading="lazy">
+          <div class="body">
+            <span class="kicker">镜头语言</span>
+            <h3>长曝与慢推的结合</h3>
+            <p>星轨段落采用长曝叠加，人物段落则用缓慢推镜。两种节奏交替出现，让天美大象mv星空始终保有呼吸感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=60" alt="城市边缘仰望可见银河的夜色场景" loading="lazy">
+          <div class="body">
+            <span class="kicker">叙事方式</span>
+            <h3>从城市走向旷野</h3>
+            <p>作品线索由城市天台出发，逐步过渡到郊野与高原。空间的位移，也对应着观看者与星空之间关系的松动与重建。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>星空作品单元</h2>
+        <p>按创作方向筛选天美大象mv星空的影像篇目，每一单元对应不同的拍摄场景与情绪基调。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市夜空</button>
+        <button class="chip" data-filter="wild">旷野星河</button>
+        <button class="chip" data-filter="behind">幕后手记</button>
+      </div>
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=60" alt="城市天台之上拍摄的星轨与楼宇轮廓" loading="lazy">
+          <div class="body">
+            <span class="kicker">城市夜空</span>
+            <h3>天台之上·第一夜</h3>
+            <p>以楼顶水塔与天线作前景，用二十分钟的连续曝光记录星轨划过天际，为天美大象mv星空定下克制的开场。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="wild">
+          <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=800&q=60" alt="旷野之上银河横贯、前景为低矮草木的星空" loading="lazy">
+          <div class="body">
+            <span class="kicker">旷野星河</span>
+            <h3>无灯区·银河正中</h3>
+            <p>在远离城区灯源的开阔地带，用广角记录银河中段。画面不添加额外光源，保留人眼所见的真实暗部层次。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="behind">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="雪夜星空下的拍摄器材与柔和光源" loading="lazy">
+          <div class="body">
+            <span class="kicker">幕后手记</span>
+            <h3>极低温拍摄的取舍</h3>
+            <p>低温会让电池骤降、镜片起雾。摄制组用保温包与定时轮换解决续航问题，也让星空视觉 MV 的现场更接近纪实状态。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=60" alt="透过窗户望见城市夜空与远处星辰的画面" loading="lazy">
+          <div class="body">
+            <span class="kicker">城市夜空</span>
+            <h3>窗与星·室内段落</h3>
+            <p>室内段落以窗框切割画面，让星空成为可望而不可即的存在，呼应天美大象mv星空关于距离的母题。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="wild">
+          <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=800&q=60" alt="高山之上星云密布、山脊剪影清晰的夜景" loading="lazy">
+          <div class="body">
+            <span class="kicker">旷野星河</span>
+            <h3>山脊线·缓慢移动</h3>
+            <p>以山脊线为地平基准，使用轨道滑移完成横移镜头，让星空与地面同时保持稳定，是星空视觉 MV 中技术难度最高的一段。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="behind">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60" alt="深蓝色调下的星尘与光点构成的视觉画面" loading="lazy">
+          <div class="body">
+            <span class="kicker">幕后手记</span>
+            <h3>色彩如何被还原</h3>
+            <p>星空素材在后期需要压低噪点、保留色相。天美大象mv星空确立了统一调色流程，使不同取景地的夜空保持一致的观感。</p>
+          </div>
+        </article>
+      </div>
+      <div class="actionbar">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">236</span></button>
+        <button class="act fav" id="favBtn" aria-pressed="false">☆ 收藏专题</button>
+        <button class="act" id="copyBtn">复制链接</button>
+        <button class="act" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天美大象mv星空动态资讯</h2>
+        <p>与关键词相关的近期创作进展、展映安排与影像观察，记录星空视觉 MV 持续生长的过程。</p>
+      </div>
+      <div class="split">
+        <ul class="list">
+          <li>
+            <span class="date">12月3日</span>
+            <div class="txt">
+              <h3>冬季星空单元完成外景补录</h3>
+              <p>天美大象mv星空的冬季单元在高海拔区域完成补录，新增三段黎明前的银河素材，用于替换早期版本中的过渡镜头。</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">11月21日</span>
+            <div class="txt">
+              <h3>公开观映场次公布</h3>
+              <p>本月星空影像专场公布了观映时间与入场方式，现场将播放天美大象mv星空完整篇章，并设有影像创作交流环节。</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">11月09日</span>
+            <div class="txt">
+              <h3>夜空拍摄参数公开分享</h3>
+              <p>创作组整理了一组拍摄参数，涵盖光圈、快门与感光度组合，供关注星空视觉 MV 的爱好者参考与复现。</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">10月27日</span>
+            <div class="txt">
+              <h3>城市光污染采样记录完成</h3>
+              <p>为选定更合适的城市拍摄点位，团队对多处天台进行了连续采样，为天美大象mv星空的城市夜空段落提供依据。</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">10月15日</span>
+            <div class="txt">
+              <h3>影像档案开放线上浏览</h3>
+              <p>作品的精选剧照与幕后花絮现已整理上线，按拍摄地分组呈现，方便观众按兴趣查找星空视觉 MV 的相关内容。</p>
+            </div>
+          </li>
+        </ul>
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=60" alt="夜晚旷野中搭建的拍摄设备与远处星空" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观演与观看指南</h2>
+        <p>无论线上浏览还是现场观映，理解星空视觉 MV 的观看方式能让细节被更好地读到。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card"><div class="body">
+          <h3>建议观看环境</h3>
+          <p>尽量在光线柔和的空间观看，屏幕亮度适中。天美大象mv星空大量使用暗部细节，过亮的环境会削弱星空层次。</p>
+        </div></div>
+        <div class="card"><div class="body">
+          <h3>时间与节奏</h3>
+          <p>完整篇章约二十六分钟，建议连续观看。中段有约四十秒的极静段落，是整部星空视觉 MV 的情绪转折点。</p>
+        </div></div>
+        <div class="card"><div class="body">
+          <h3>适合的观众</h3>
+          <p>对影像语言、夜空摄影与城市夜色感兴趣的观众，都能在天美大象mv星空中找到可被解读的细节。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于天美大象mv星空，观众最常提出的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美大象mv星空是怎样的作品？ <span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它是一组以星空为核心的视觉 MV 创作，包含城市夜空、旷野星河与幕后手记几个部分，强调真实夜空质感与克制的叙事节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有摄影基础也能看懂吗？ <span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。作品以情绪与画面推进为主线，技术信息集中在幕后手记单元，不影响整体观看体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">星空画面是真实拍摄的吗？ <span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主体画面来自真实拍摄，星轨与银河段落以长曝光完成。后期仅做降噪与色调统一，不改变星空方位与结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与现场观映？ <span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关注动态资讯中的场次公布信息，按提示完成登记即可。现场名额有限，建议提前留意开放时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否引用其中片段？ <span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>用于个人学习与分享时，请保留作品署名与出处，并避免对画面进行二次改编。</p></div>
+        </div>
+      </div>
+      <div class="actionbar">
+        <button class="act" id="authorBtn">作者信息</button>
+        <button class="act" id="reportBtn">问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>天美大象mv星空</h3>
+        <p style="font-size:.92rem;color:#c9d1f0;margin:0">以星空为母题的视觉 MV 创作专题，记录夜色、星河与城市微光之间的影像关系。内容持续更新，欢迎按兴趣浏览。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">影像定位</a></li>
+          <li><a href="#works">星空作品</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#guide">观演指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#works">星空视觉MV</a></li>
+          <li><a href="#works">天美大象影像作品</a></li>
+          <li><a href="#news">夜空拍摄观察</a></li>
+          <li><a href="#faq">观映问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 天美大象mv星空影像专题　内容整理与呈现 · 持续更新</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天美大象mv星空",
+  "url": "https://example.com/tianmei-daxiang-mv-xingkong",
+  "description": "天美大象mv星空专题，聚焦星空主题视觉MV创作，呈现天美大象影像作品、幕后花絮与观演指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天美大象影像工作室"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '已为星空专题点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏专题';
+    showToast(faved ? '专题已收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享给同样喜欢星空影像的朋友');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者与创作组', '天美大象mv星空由天美大象影像工作室星空影像组创作，长期关注夜空摄影与视觉叙事，作品以真实星象与城市夜色为素材来源。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '感谢你的反馈。请说明你遇到的问题所在段落与具体内容，我们会尽快核对并修正相关描述。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
